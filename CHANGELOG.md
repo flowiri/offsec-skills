@@ -2,6 +2,9 @@
 
 Mỗi lần sửa skill: tăng `version` trong `plugins/offsec-skills/.claude-plugin/plugin.json` và ghi vào đây.
 
+## 2.1.1
+- Bước 5: nêu rõ phản biện là bước bắt buộc, luôn tự chạy; không hỏi lại người dùng và không giao báo cáo nháp khi bước này chưa xong. Các bước trước chưa hoàn tất thì vẫn chạy, kèm thông tin phần còn thiếu.
+
 ## 2.1.0
 - Bước 3 (`decision-point-exercise.md`): mỗi rule phải được thử với **mọi hình dạng path** mà rule đó có thể nhắm tới (suffix ngay sau prefix, có một id, nhiều id, chỉ prefix; với rule có ràng buộc số segment thì thử đúng số đó và ±1), không chỉ một mẫu. Generator chỉ sinh một dạng thì không chạm tới chỗ các rule chồng lên nhau ở path ngắn nhất.
 - Bước 5: chờ verifier trả kết quả rồi mới chốt báo cáo; không tạo được subagent thì thử lại một lần, sau đó chuyển sang tự phản biện; ghi rõ bước phản biện đã chạy theo cách nào.

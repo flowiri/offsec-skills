@@ -79,6 +79,8 @@ Trước khi viết báo cáo cuối, chạy bước phản biện theo `agents/
 - danh sách "cần xác minh";
 - danh sách finding dự kiến.
 
+**Đây là bước bắt buộc, luôn tự chạy.** Không hỏi người dùng có muốn chạy phản biện không, không đưa nó ra như một lựa chọn hay việc làm sau, và không giao báo cáo (kể cả bản nháp) như kết quả của audit khi bước này chưa xong. Yêu cầu audit ban đầu đã bao gồm bước này. Nếu Bước 1–3 chưa hoàn tất vì lý do nào đó (công cụ bị chặn, thiếu môi trường) thì vẫn chạy phản biện, và nói cho verifier biết phần nào chưa làm. Chỉ bỏ qua khi người dùng nói rõ là không cần, và khi đó ghi điều này trong báo cáo.
+
 **Chờ verifier xong rồi mới chốt báo cáo.** Nếu verifier chạy nền thì đừng kết thúc lượt làm việc khi nó chưa trả kết quả; báo cáo viết trước bước này chỉ là bản nháp. Nếu không tạo được subagent (lỗi công cụ, lỗi tạm thời) thì thử lại một lần; vẫn lỗi thì làm theo cách 3. Trong báo cáo, ghi rõ bước phản biện đã chạy theo cách nào.
 
 Verifier chạy với context mới, không bị neo vào các finding đã có, và có nhiệm vụ **bác bỏ** từng kết luận bằng input cụ thể. Kết luận nào bị bác bỏ thì chuyển thành finding. Kết luận "cần xác minh" nào mà verifier chứng minh được bằng source hoặc bằng hành vi framework đã biết thì chuyển thành finding đã xác nhận.
